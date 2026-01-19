@@ -25,6 +25,10 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+report/
+Literature/
+BERN03_project_4_assignments.pdf
+20th_Cent_Rean_v3/
 
 # PyInstaller
 #  Usually these files are written by a python script from a template

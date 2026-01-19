@@ -1,0 +1,413 @@
+(4) kunruh@thinkfreax ~/D/S/P/M/4/M/P/4 (master)> python src/main.py
+Setting up output directories...
+Created/verified directory: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality
+Created/verified directory: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations
+Created/verified directory: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/climatology
+Created/verified directory: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/data
+Output base directory: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs
+
+Loading reanalysis data...
+
+Reanalysis Data Format Information:
+  Air temperature data:
+    Shape: (2160, 181, 360) (time, lat, lon)
+    Data type: float32
+    Min value: 213.12 K
+    Max value: 316.28 K
+  Precipitation data:
+    Shape: (2160, 181, 360) (time, lat, lon)
+    Data type: float32
+    Min value: 0.0000 mm/day
+    Max value: 10.6512 mm/day
+  Pressure data:
+    Shape: (2160, 181, 360) (time, lat, lon)
+    Data type: float32
+  Latitude range: -90.00° to 90.00° (181 points)
+  Longitude range: 0.00° to 359.00° (360 points)
+  Time range: 1836-01-01 00:00:00 to 2015-12-01 00:00:00
+  Total time steps: 2160
+  Temporal resolution: Monthly
+
+Loading tree ring data...
+
+N-TREND2015_EUR (CSV): shape (1262, 9)
+Columns: ['Year', 'Efmean', 'SFIN', 'JAEM', 'FORF', 'TAT', 'TYR', 'SCOT', 'TAA']
+
+sup1_recon_wang2022 (CSV): shape (1246, 5)
+Columns: ['Year_CE', 'L105_MXD_RSFi_ratio', 'L20_MXD_RSFi_ratio', 'L135_MXD_RSFi_ratio', 'Quex_MXD_RSFi_ratio']
+
+============================================================
+SEASONALITY ANALYSIS: TREE RING vs MONTHLY CLIMATE
+============================================================
+
+Reanalysis time range: 1836 to 2015
+
+N-TREND_SFIN (Finland):
+  Overlapping years: 1836 to 2000 (165 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_SFIN.png
+  Temperature - Most correlated months:
+    May: r=0.538 (p=0.000) *
+    Mar: r=0.510 (p=0.000) *
+    Apr: r=0.456 (p=0.000) *
+  Precipitation - Most correlated months:
+    Apr: r=0.317 (p=0.000) *
+    Mar: r=0.297 (p=0.000) *
+    May: r=0.148 (p=0.057)
+  Sea Level Pressure - Most correlated months:
+    Mar: r=-0.301 (p=0.000) *
+    Apr: r=-0.276 (p=0.000) *
+    Dec: r=-0.239 (p=0.002) *
+
+N-TREND_JAEM (Sweden):
+  Overlapping years: 1836 to 2011 (176 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_JAEM.png
+  Temperature - Most correlated months:
+    Aug: r=0.581 (p=0.000) *
+    May: r=0.565 (p=0.000) *
+    Apr: r=0.502 (p=0.000) *
+  Precipitation - Most correlated months:
+    Apr: r=0.261 (p=0.000) *
+    Jun: r=0.152 (p=0.044) *
+    Sep: r=0.151 (p=0.045) *
+  Sea Level Pressure - Most correlated months:
+    Aug: r=0.180 (p=0.017) *
+    Sep: r=-0.155 (p=0.041) *
+    Jul: r=0.147 (p=0.051)
+
+N-TREND_FORF (Norway):
+  Overlapping years: 1836 to 2005 (170 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_FORF.png
+  Temperature - Most correlated months:
+    May: r=0.337 (p=0.000) *
+    Apr: r=0.255 (p=0.001) *
+    Mar: r=0.243 (p=0.001) *
+  Precipitation - Most correlated months:
+    Aug: r=0.297 (p=0.000) *
+    Jun: r=0.237 (p=0.002) *
+    Jul: r=0.193 (p=0.012) *
+  Sea Level Pressure - Most correlated months:
+    Aug: r=-0.125 (p=0.105)
+    Jun: r=-0.112 (p=0.147)
+    May: r=0.095 (p=0.216)
+
+N-TREND_TAT (Slovakia/Poland):
+  Overlapping years: 1836 to 2011 (176 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_TAT.png
+  Temperature - Most correlated months:
+    May: r=0.387 (p=0.000) *
+    Apr: r=0.237 (p=0.002) *
+    Jun: r=0.212 (p=0.005) *
+  Precipitation - Most correlated months:
+    Nov: r=-0.291 (p=0.000) *
+    Oct: r=-0.215 (p=0.004) *
+    Sep: r=-0.183 (p=0.015) *
+  Sea Level Pressure - Most correlated months:
+    May: r=0.342 (p=0.000) *
+    Nov: r=0.314 (p=0.000) *
+    Oct: r=0.276 (p=0.000) *
+
+N-TREND_TYR (Austria):
+  Overlapping years: 1836 to 2003 (168 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_TYR.png
+  Temperature - Most correlated months:
+    Aug: r=0.538 (p=0.000) *
+    Sep: r=0.403 (p=0.000) *
+    May: r=0.316 (p=0.000) *
+  Precipitation - Most correlated months:
+    Aug: r=-0.186 (p=0.016) *
+    Feb: r=-0.136 (p=0.079)
+    Sep: r=-0.133 (p=0.086)
+  Sea Level Pressure - Most correlated months:
+    Sep: r=0.350 (p=0.000) *
+    Aug: r=0.344 (p=0.000) *
+    May: r=0.271 (p=0.000) *
+
+N-TREND_SCOT (Scotland):
+  Overlapping years: 1836 to 2010 (175 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_SCOT.png
+  Temperature - Most correlated months:
+    Aug: r=0.592 (p=0.000) *
+    Jul: r=0.505 (p=0.000) *
+    Apr: r=0.429 (p=0.000) *
+  Precipitation - Most correlated months:
+    Jul: r=-0.265 (p=0.000) *
+    Aug: r=-0.259 (p=0.001) *
+    May: r=-0.179 (p=0.018) *
+  Sea Level Pressure - Most correlated months:
+    Aug: r=0.277 (p=0.000) *
+    Jul: r=0.253 (p=0.001) *
+    Oct: r=-0.127 (p=0.093)
+
+N-TREND_TAA (Switzerland):
+  Overlapping years: 1836 to 2010 (175 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_N-TREND_TAA.png
+  Temperature - Most correlated months:
+    Mar: r=0.264 (p=0.000) *
+    May: r=0.257 (p=0.001) *
+    Nov: r=0.236 (p=0.002) *
+  Precipitation - Most correlated months:
+    May: r=-0.134 (p=0.077)
+    Dec: r=0.121 (p=0.111)
+    Aug: r=0.106 (p=0.162)
+  Sea Level Pressure - Most correlated months:
+    May: r=0.266 (p=0.000) *
+    Apr: r=0.262 (p=0.000) *
+    Mar: r=0.198 (p=0.009) *
+
+wang2022_L105_MXD_RSFi_ratio (Canada_QC_Manicouagan):
+  Overlapping years: 1836 to 2015 (180 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_wang2022_L105_MXD_RSFi_ratio.png
+  Temperature - Most correlated months:
+    Jun: r=0.325 (p=0.000) *
+    Aug: r=0.290 (p=0.000) *
+    Apr: r=0.250 (p=0.001) *
+  Precipitation - Most correlated months:
+    Jun: r=-0.245 (p=0.001) *
+    Apr: r=-0.102 (p=0.173)
+    Oct: r=-0.093 (p=0.213)
+  Sea Level Pressure - Most correlated months:
+    Jun: r=0.206 (p=0.006) *
+    Aug: r=0.125 (p=0.095)
+    Oct: r=0.121 (p=0.105)
+
+wang2022_L20_MXD_RSFi_ratio (Canada_QC_Caniapiscau):
+  Overlapping years: 1836 to 2015 (180 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_wang2022_L20_MXD_RSFi_ratio.png
+  Temperature - Most correlated months:
+    Apr: r=0.266 (p=0.000) *
+    Nov: r=0.212 (p=0.004) *
+    Feb: r=0.207 (p=0.005) *
+  Precipitation - Most correlated months:
+    Mar: r=-0.133 (p=0.074)
+    Sep: r=-0.109 (p=0.144)
+    Oct: r=-0.097 (p=0.193)
+  Sea Level Pressure - Most correlated months:
+    Mar: r=0.142 (p=0.058)
+    Apr: r=-0.065 (p=0.388)
+    Nov: r=-0.060 (p=0.426)
+
+wang2022_L135_MXD_RSFi_ratio (Canada_QC_Kuujjuarapik_Inland):
+  Overlapping years: 1836 to 2008 (173 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_wang2022_L135_MXD_RSFi_ratio.png
+  Temperature - Most correlated months:
+    Oct: r=0.263 (p=0.000) *
+    Apr: r=0.243 (p=0.001) *
+    May: r=0.238 (p=0.002) *
+  Precipitation - Most correlated months:
+    Feb: r=-0.222 (p=0.003) *
+    May: r=-0.154 (p=0.043) *
+    Jan: r=-0.114 (p=0.137)
+  Sea Level Pressure - Most correlated months:
+    Sep: r=-0.113 (p=0.139)
+    Nov: r=-0.111 (p=0.145)
+    Feb: r=0.086 (p=0.262)
+
+wang2022_Quex_MXD_RSFi_ratio (Canada_QC_Hudson_Bay_Coast):
+  Overlapping years: 1836 to 1989 (154 years)
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/seasonality_wang2022_Quex_MXD_RSFi_ratio.png
+  Temperature - Most correlated months:
+    Jan: r=0.125 (p=0.123)
+    Feb: r=0.122 (p=0.131)
+    Nov: r=0.091 (p=0.262)
+  Precipitation - Most correlated months:
+    May: r=-0.171 (p=0.034) *
+    Feb: r=-0.156 (p=0.054)
+    Apr: r=-0.132 (p=0.104)
+  Sea Level Pressure - Most correlated months:
+    Nov: r=-0.167 (p=0.039) *
+    Jul: r=-0.159 (p=0.048) *
+    Sep: r=-0.133 (p=0.099)
+
+============================================================
+CREATING OVERALL SEASONALITY PLOT
+============================================================
+
+Per-site mean correlations (averaged across months):
+                                 site  mean_temp_r  std_temp_r  mean_precip_r  std_precip_r  mean_pres_r  std_pres_r
+                      SFIN\n(Finland)        0.314       0.122          0.067         0.132       -0.131       0.117
+                       JAEM\n(Sweden)        0.352       0.149          0.051         0.112        0.016       0.094
+                       FORF\n(Norway)        0.119       0.103          0.080         0.113       -0.004       0.073
+               TAT\n(Slovakia/Poland)        0.130       0.123         -0.066         0.116        0.158       0.112
+                       TYR\n(Austria)        0.184       0.169         -0.067         0.075        0.190       0.102
+                     SCOT\n(Scotland)        0.343       0.123         -0.075         0.111        0.053       0.112
+                   TAA\n(Switzerland)        0.133       0.087         -0.019         0.076        0.133       0.089
+        L105\n(Canada_QC_Manicouagan)        0.197       0.074         -0.059         0.074        0.072       0.064
+         L20\n(Canada_QC_Caniapiscau)        0.144       0.072         -0.050         0.044       -0.008       0.055
+L135\n(Canada_QC_Kuujjuarapik_Inland)        0.179       0.076         -0.071         0.075       -0.014       0.063
+   Quex\n(Canada_QC_Hudson_Bay_Coast)        0.059       0.051         -0.044         0.088       -0.023       0.083
+Saved per-site correlation table: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/data/overall_site_correlations.csv
+
+Average Monthly Correlation Coefficients:
+
+Temperature:
+  Jan: r=0.128
+  Feb: r=0.137
+  Mar: r=0.254
+  Apr: r=0.277
+  May: r=0.316
+  Jun: r=0.191
+  Jul: r=0.151
+  Aug: r=0.252
+  Sep: r=0.168
+  Oct: r=0.147
+  Nov: r=0.189
+  Dec: r=0.138
+  Overall Average: r=0.196
+
+Precipitation:
+  Jan: r=-0.055
+  Feb: r=-0.055
+  Mar: r=-0.002
+  Apr: r=0.011
+  May: r=-0.056
+  Jun: r=0.033
+  Jul: r=-0.043
+  Aug: r=-0.050
+  Sep: r=-0.032
+  Oct: r=-0.075
+  Nov: r=0.012
+  Dec: r=0.033
+  Overall Average: r=-0.023
+
+Sea Level Pressure:
+  Jan: r=0.048
+  Feb: r=0.024
+  Mar: r=0.076
+  Apr: r=0.039
+  May: r=0.094
+  Jun: r=0.031
+  Jul: r=0.043
+  Aug: r=0.089
+  Sep: r=0.012
+  Oct: r=0.045
+  Nov: r=0.016
+  Dec: r=-0.035
+  Overall Average: r=0.040
+Saved combined: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_seasonality.png
+
+Saving individual seasonality plots...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_temp_lines.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_precip_lines.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_pressure_lines.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_temp_heatmap.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_precip_heatmap.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/seasonality/overall_pressure_heatmap.png
+
+============================================================
+CORRELATION ANALYSIS: TREE RING vs REANALYSIS
+============================================================
+
+Computing annual means for reanalysis data...
+Reanalysis time range: 1836 to 2015
+
+Processing N-TREND2015 data...
+Available columns: ['Year', 'Efmean', 'SFIN', 'JAEM', 'FORF', 'TAT', 'TYR', 'SCOT', 'TAA']...
+Found N-TREND sites: ['SFIN', 'JAEM', 'FORF', 'TAT', 'TYR', 'SCOT', 'TAA']
+
+Processing wang2022 Chronologies data...
+Available columns: ['Year_CE', 'L105_MXD_RSFi_ratio', 'L20_MXD_RSFi_ratio', 'L135_MXD_RSFi_ratio', 'Quex_MXD_RSFi_ratio']
+Found wang2022 sites: ['L105_MXD_RSFi_ratio', 'L20_MXD_RSFi_ratio', 'L135_MXD_RSFi_ratio', 'Quex_MXD_RSFi_ratio']
+
+N-TREND_SFIN:
+  Aligned years: 1836 to 2000 (165 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_SFIN_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_SFIN_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_SFIN_pressure.png
+
+N-TREND_JAEM:
+  Aligned years: 1836 to 2011 (176 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_JAEM_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_JAEM_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_JAEM_pressure.png
+
+N-TREND_FORF:
+  Aligned years: 1836 to 2005 (170 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_FORF_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_FORF_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_FORF_pressure.png
+
+N-TREND_TAT:
+  Aligned years: 1836 to 2011 (176 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TAT_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TAT_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TAT_pressure.png
+
+N-TREND_TYR:
+  Aligned years: 1836 to 2003 (168 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TYR_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TYR_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TYR_pressure.png
+
+N-TREND_SCOT:
+  Aligned years: 1836 to 2010 (175 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_SCOT_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_SCOT_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_SCOT_pressure.png
+
+N-TREND_TAA:
+  Aligned years: 1836 to 2010 (175 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TAA_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TAA_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_N-TREND_TAA_pressure.png
+
+wang2022_L105_MXD_RSFi_ratio:
+  Aligned years: 1836 to 2015 (180 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L105_MXD_RSFi_ratio_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L105_MXD_RSFi_ratio_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L105_MXD_RSFi_ratio_pressure.png
+
+wang2022_L20_MXD_RSFi_ratio:
+  Aligned years: 1836 to 2015 (180 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L20_MXD_RSFi_ratio_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L20_MXD_RSFi_ratio_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L20_MXD_RSFi_ratio_pressure.png
+
+wang2022_L135_MXD_RSFi_ratio:
+  Aligned years: 1836 to 2008 (173 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L135_MXD_RSFi_ratio_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L135_MXD_RSFi_ratio_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_L135_MXD_RSFi_ratio_pressure.png
+
+wang2022_Quex_MXD_RSFi_ratio:
+  Aligned years: 1836 to 1989 (154 years)
+  Computing correlations with temperature...
+  Computing correlations with precipitation...
+  Computing correlations with sea level pressure...
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_Quex_MXD_RSFi_ratio_temperature.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_Quex_MXD_RSFi_ratio_precipitation.png
+  Saved: /home/kunruh/Documents/Studium/Physik/Master/4/ModellingClimateSystem/Projects/4/outputs/figures/correlations/correlation_map_wang2022_Quex_MXD_RSFi_ratio_pressure.png
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+(4) kunruh@thinkfreax ~/D/S/P/M/4/M/P/4 (master)> 
